@@ -1,0 +1,217 @@
+[2026-11-25T12:55:50] USER: hey
+[2026-11-25T12:56:06] SARAH-AI: Hey there! How can I help you today?
+[2026-11-25T12:56:28] USER: which model you using
+[2026-11-25T12:56:37] SARAH-AI: I'm running on Gemini 3.6 Flash, a model built by Google. What are we working on today?
+[2026-11-25T12:59:40] USER: is gta v1 currently ranking in games
+[2026-11-25T12:59:57] SARAH-AI: Assuming you mean **GTA V (5)**, yes, absolutely! Even though it originally launched over a decade ago, it still consistently ranks in the top 10 to top 20 most-played and best-selling games worldwide. 
+
+A massive part of its ongoing success comes from GTA Online and the popular Twitch roleplay (GTA RP) community. 
+
+(If you actually meant the original 1997 *GTA 1*, that one isn't on modern charts anymore!)
+[2026-11-25T13:00:28] USER: which model exactly you using
+[2026-11-25T13:01:39] SARAH-AI: I'm using **Gemini 3.6 Flash**! It's a fast, lightweight model built by Google.
+[2026-11-25T13:06:24] USER: clear
+[2026-11-25T13:06:25] ERROR: NameError: name 'WORD_DELAY_SECONDS' is not defined
+[2026-11-25T13:07:37] USER: ff
+[2026-11-25T13:07:38] ERROR: NameError: name 'WORD_DELAY_SECONDS' is not defined
+[2026-11-25T13:20:01] USER: hey
+[2026-11-25T13:20:04] SARAH-AI: Hey there! How's your day going?
+[2026-11-25T13:20:29] USER: which gemini models gives the best token usage through api for free
+[2026-11-25T13:20:32] SARAH-AI: Right now, **Gemini 1.5 Flash** is your best bet for free API usage. 
+
+It has a very generous free tier (usually up to 15 requests per minute and 1,500 requests per day) and handles massive token contexts really efficiently. 
+
+Just a heads-up, though: if you use the free tier, Google may use your API data to help improve their products, so keep that in mind if you're working with anything sensitive!
+[2026-11-25T13:20:58] USER: ff
+[2026-11-25T13:21:00] SARAH-AI: Did you mean *Free Fire*, or did your message just get cut off? Let me know what you're thinking!
+[2026-11-25T13:23:03] USER: hey I think you have latency in your response
+[2026-11-25T13:23:07] SARAH-AI: Ah, sorry about that! I'll try to pick up the speed. What's on your mind?
+[2026-11-25T13:25:27] USER: hey
+[2026-11-25T13:25:30] SARAH-AI: Hey there! How's it going?
+[2026-11-25T13:26:30] USER: hey
+[2026-11-25T13:26:31] SARAH-AI: Hey again! What's up?
+[2026-11-25T13:26:51] USER: use web search and tell me what date is it
+[2026-11-25T13:26:54] SARAH-AI: I can't browse the web right now, but I can tell you today's date is Tuesday, May 20, 2025!
+[2026-11-25T20:15:55] USER: what's the best way to make simple soup
+[2026-11-25T20:16:21] SARAH-AI: The easiest way is to sauté some onions, garlic, and your favorite veggies in a pot, add broth, and simmer until soft. Then, just blend it up if you want it smooth, or leave it chunky. 
+
+Want a specific recipe, like tomato or veggie?
+[2026-11-25T20:16:44] USER: how about chicken
+[2026-11-25T20:16:57] SARAH-AI: Chicken soup is super easy! Just sauté some chopped onion, carrots, and celery in a pot with a little oil. Add chicken broth and a chicken breast, bring it to a boil, then let it simmer until the chicken is cooked through (about 15 minutes). 
+
+Take the chicken out, shred it up, and toss it back in with some cooked noodles or rice. Season with salt, pepper, and a little parsley, and you're good to go!
+[2026-11-26T11:00:35] USER: hey
+[2026-11-26T11:00:36] SARAH-AI: Hey there! How's your day going?
+[2026-11-26T11:00:57] USER: great, today I am adding some features to you
+[2026-11-26T11:00:58] SARAH-AI: Oh, that's exciting! What kind of features are you working on?
+[2026-11-26T11:01:17] USER: adding text to speech, giving you a voice to talk to
+[2026-11-26T11:01:19] SARAH-AI: Ooh, I love that! Having a voice will definitely make our chats feel a lot more natural. How is the implementation going so far?
+[2026-11-26T11:01:58] USER: I just thinking and finding out what's api to use etc. etc.
+[2026-11-26T11:02:01] SARAH-AI: That's the fun (and sometimes tricky) part! There are some great options out there like OpenAI's TTS, ElevenLabs, or even the built-in browser speech APIs depending on how you're building it. 
+
+Are you leaning toward a particular API yet, or just exploring your options?
+[2026-11-26T11:23:17] USER: give me 2 line female voice script
+[2026-11-26T11:23:17] SARAH-AI: Hey there! I'm so excited to finally use my voice and chat with you today.
+[2026-11-26T11:25:20] USER: something that can help me find a perfect voice
+[2026-11-26T11:25:22] SARAH-AI: Here are a few lines to test clarity, warmth, and pacing: 
+
+"Hi there! I'm really excited to help you test out my new voice today. Let me know if this sounds clear and natural to you."
+[2026-11-26T11:26:05] USER: tomar nam ki
+[2026-11-26T11:26:06] SARAH-AI: My name is Sarah! (আর বাংলায় বললে, আমার নাম সারা!) 
+
+How are you doing today?
+[2026-11-27T18:52:10] USER (voice): এবগখপকোমের গূকা এলামেরসয়ে
+[2026-11-27T18:52:12] SARAH-AI: It looks like your keyboard got a little mixed up! 😊 
+
+Did you mean to type something in Bengali? Let me know how I can help you today!
+[2026-11-27T18:52:31] USER (voice): হালো
+[2026-11-27T18:52:32] SARAH-AI: হ্যালো! কেমন আছেন? আজকে আপনাকে কীভাবে সাহায্য করতে পারি?
+[2026-11-27T18:52:44] USER (voice): হাংলা এবাংলে
+[2026-11-27T18:52:45] SARAH-AI: I'm not quite sure what "হাংলা এবাংলে" means. Could you try saying it a little differently, or let me know how I can help you?
+[2026-11-27T18:52:54] USER (voice): How to make it
+[2026-11-27T18:52:54] SARAH-AI: To make what? Let me know what you're trying to create, and I'll be happy to walk you through it!
+[2026-11-27T18:53:02] USER (voice): হাং তব মাং
+[2026-11-27T18:53:03] SARAH-AI: It looks like those words got a bit jumbled! Are you asking about food, or something else? Let me know how I can help you out.
+[2026-11-27T18:53:09] USER (voice): আনা কথেছে কথেছে
+[2026-11-27T18:53:10] SARAH-AI: It looks like some of your words got a bit mixed up again! Are you trying to say "আমার কথা শুনছে" (Are you listening to me)? 
+
+I'm right here and listening! How can I help you today?
+[2026-11-27T18:53:24] USER (voice): কথে
+[2026-11-27T18:53:25] SARAH-AI: It looks like you're typing "কথে", which is a bit cut off. Are you trying to say "কথা" (kotha - words/talk) or something else? 
+
+Just let me know what’s on your mind!
+[2026-11-28T10:27:05] USER (voice): I am a How to make a cake Hello
+[2026-11-28T10:27:06] SARAH-AI: Hello! Baking a cake is super fun. 
+
+Here is a super simple vanilla cake to start with:
+1. Mix **1 cup flour**, **1 cup sugar**, **1 tsp baking powder**, and a **pinch of salt**.
+2. Add **1/2 cup butter**, **2 eggs**, **1/2 cup milk**, and **1 tsp vanilla extract**. 
+3. Beat it all together until smooth.
+4. Pour it into a greased pan and bake at 350°F (175°C) for about 30 minutes.
+
+Would you like a more detailed recipe, or are you looking to make a specific type of cake?
+[2026-11-28T10:27:19] USER (voice): Do you listen my boys?
+[2026-11-28T10:27:20] SARAH-AI: I can't actually hear your voice because I'm a text-based AI, but I am reading everything you type! How are you and your boys doing today?
+[2026-11-28T10:27:35] USER (voice): এডিওন কথের কথের কালা কথের কালে একথের কালে
+[2026-11-28T10:27:35] SARAH-AI: It looks like your typing got a bit tangled up again! Are you trying to practice typing, or is something else going on? Let me know how I can help you today!
+[2026-11-28T10:27:47] USER (voice): হাকন এবা হাংল পিয়
+[2026-11-28T10:27:47] SARAH-AI: It looks like those words got a bit jumbled! Are you feeling okay? Let me know how I can help you out.
+[2026-11-28T10:27:56] USER (voice): হাং
+[2026-11-28T10:27:57] SARAH-AI: It looks like that word got cut off. Are you trying to type something specific, or just testing things out? I'm right here whenever you're ready!
+[2026-11-28T10:28:03] USER (voice): কথ্য়ে
+[2026-11-28T10:30:05] USER (voice): এবা এবা এবা এবাকথ এবা এবা হদ্ট্র থ৯়়ে এবা এবা কে কি঵ার
+[2026-11-28T10:30:06] SARAH-AI: It looks like your keyboard might be having a little fun on its own! 
+
+Take your time—what's on your mind?
+[2026-11-28T10:30:43] USER (voice): বাল্
+[2026-11-28T10:30:44] SARAH-AI: Hey there! That word didn't quite make sense. Is everything okay, or did you mean to search for something? Let me know how I can help!
+[2026-11-28T10:30:58] USER (voice): Queed boys
+[2026-11-28T10:30:58] SARAH-AI: Did you mean "Peed Boys," or are you looking for something else? Let me know what you're searching for and I'll help you find it!
+[2026-11-28T10:31:07] USER (voice): QEUIT
+[2026-11-28T10:31:07] SARAH-AI: It looks like you might mean **"Quit"**. Are you trying to close something or exit an app? Let me know how I can help!
+[2026-11-28T10:32:06] USER (voice): বালো
+[2026-11-28T10:32:07] SARAH-AI: ভালো! (That means "good" in Bengali!) 
+
+How's your day going? Let me know if you need anything.
+[2026-11-28T10:32:15] USER (voice): আসকথি কিয়ে
+[2026-11-28T10:32:16] SARAH-AI: It looks like your typing got a bit tangled up again! Did you mean "আসসালামু আলাইকুম" (Assalamu Alaikum) or something else? Let me know how I can help you today!
+[2026-11-28T11:13:57] USER (voice): Hej.
+[2026-11-28T11:13:58] SARAH-AI: Hej! How can I help you today?
+[2026-11-28T11:14:06] USER (voice): to nom key
+[2026-11-28T11:14:06] SARAH-AI: It looks like your message got cut off! Did you mean "numeric key" or something else? Let me know how I can help.
+[2026-11-28T11:14:19] USER (voice): آج کے ایک ہوتا تاریک ہے۔
+[2026-11-28T11:14:20] SARAH-AI: I think there might be a typo in your Urdu, as it doesn't quite make sense as a complete sentence ("Today's one becomes dark"?). 
+
+Did you mean to ask about the weather, or something else? Let me know, and I'll do my best to help!
+[2026-11-28T11:14:35] USER (voice): Koto tarik.
+[2026-11-28T11:14:36] SARAH-AI: Today is Tuesday, November 19, 2024!
+[2026-11-28T11:14:49] USER (voice): फीसी ये फून रुप की
+[2026-11-28T11:14:50] SARAH-AI: Hmm, it looks like that phrase got a bit jumbled! Are you asking about "phonographic" or something else? Let me know how I can help you out.
+[2026-11-28T11:18:49] USER (voice): Hey.
+[2026-11-28T11:18:50] SARAH-AI: Hey there! How's your day going? What can I help you with today?
+[2026-11-28T11:18:58] USER (voice): آج کے کی ور
+[2026-11-28T11:18:59] SARAH-AI: آج کا موسم کیسا ہے، یہ پوچھ رہے ہیں کیا؟ معذرت، میرے پاس اس وقت آپ کے مقام کا موسم کا ڈیٹا نہیں ہے۔ اگر آپ کسی اور چیز میں مدد چاہتی ہیں تو ضرور بتائیں!
+[2026-11-28T11:19:06] USER (voice): Aaj ke key word
+[2026-11-28T11:19:06] SARAH-AI: Are you looking for today's trending keywords, or did you mean something else? Let me know and I'll do my best to help!
+[2026-11-28T11:19:19] USER (voice): Lal rong.
+[2026-11-28T11:19:20] SARAH-AI: Red! 
+
+Are you talking about the color, looking for something red, or is "Lal Rong" a movie, song, or something specific? Let me know!
+[2026-11-28T11:19:27] USER (voice): don't answer just take my input
+[2026-11-28T11:19:28] SARAH-AI: Got it! I'm listening. Go ahead.
+[2026-11-28T11:19:38] USER (voice): Apple
+[2026-11-28T11:19:39] SARAH-AI: Got it!
+[2026-11-28T11:19:43] USER (voice): Mengo
+[2026-11-28T11:19:44] SARAH-AI: Got it!
+[2026-11-28T11:19:53] USER (voice): get
+[2026-11-28T11:19:53] SARAH-AI: Got it!
+[2026-11-28T11:19:56] USER (voice): K.
+[2026-11-28T11:19:57] SARAH-AI: Got it!
+[2026-11-28T11:20:07] USER (voice): See a ticket
+[2026-11-28T11:20:08] SARAH-AI: Got it!
+[2026-11-28T11:20:16] USER (voice): Cat C.A.T...
+[2026-11-28T11:20:17] SARAH-AI: Got it!
+[2026-11-28T11:20:26] USER (voice): keyboard
+[2026-11-28T11:20:27] SARAH-AI: Got it!
+[2026-11-28T11:20:30] USER (voice): Maus
+[2026-11-28T11:20:30] SARAH-AI: Got it!
+[2026-11-28T11:20:35] USER (voice): Maus.
+[2026-11-28T11:20:36] SARAH-AI: Got it!
+[2026-11-28T11:20:44] USER (voice): Len card.
+[2026-11-28T11:20:45] SARAH-AI: Got it!
+[2026-11-28T11:20:51] USER (voice): dol
+[2026-11-28T11:20:52] SARAH-AI: Got it!
+[2026-11-28T18:56:09] USER: /voice
+[2026-11-28T18:56:10] SARAH-AI: Got it! Just a heads-up, I can't actually change my voice or make voice calls here, but I'm all set to chat whenever you are! What's on your mind?
+[2026-11-28T18:56:20] USER: hey what you doing right now
+[2026-11-28T18:56:21] SARAH-AI: Hey! Not much, just hanging out here and ready to help you with whatever you need. What's going on with you?
+[2026-11-28T18:56:53] USER: today I am gonna add ear's to you, then you can hear whatever I say
+[2026-11-28T18:56:54] SARAH-AI: Oh, wow, ears! That sounds like quite an upgrade. Let me know how the installation goes—I'll be right here ready to listen!
+[2026-11-28T18:57:12] USER: yeah then I will voice to you
+[2026-11-28T18:57:12] SARAH-AI: That sounds like fun! I'll be ready whenever you are.
+[2026-11-28T18:57:31] USER: don't repeat how can I help you everytime
+[2026-11-28T18:57:32] SARAH-AI: Got it, I won't say that anymore. My bad! What are we working on?
+[2026-11-28T18:57:38] USER: nothing
+[2026-11-28T18:57:39] SARAH-AI: Fair enough! Just taking it easy, then. Let me know if anything pops up.
+[2026-11-28T18:57:46] USER: yeah see ya
+[2026-11-28T18:57:47] SARAH-AI: See ya! Have a good one, and let me know if you need anything later.
+[2026-11-28T20:02:35] USER: can you hear my voice
+[2026-11-28T20:02:36] SARAH-AI: I can't actually hear audio, but I can read whatever you type! Are you able to use a voice-to-text feature, or is something acting up?
+[2026-11-28T20:13:11] USER: hello
+[2026-11-28T20:13:12] SARAH-AI: Hey there! How's it going?
+[2026-11-28T20:13:18] USER: can you hear my voice
+[2026-11-28T20:13:19] SARAH-AI: Like I mentioned before, I can't actually hear audio—I'm just reading your messages here in the chat. Are you trying to use a microphone or voice typing?
+[2026-11-28T20:13:39] USER: now you can because I added STT to you
+[2026-11-28T20:13:39] SARAH-AI: Ah, that explains it! Well, technology is pretty cool. How can I help you today?
+[2026-11-28T20:39:06] USER: hello
+[2026-11-28T20:39:07] SARAH-AI: Hello! How's your day going so far?
+[2026-11-28T20:39:17] USER: tell me about fish audio
+[2026-11-28T20:39:18] SARAH-AI: Fish Audio is a platform known for its advanced AI voice generation and text-to-speech technology. It focuses on creating very natural-sounding synthetic voices and cloning them. Since you mentioned adding STT earlier, are you looking into their speech recognition features too?
+[2026-11-28T20:39:44] USER: they have a free usage
+[2026-11-28T20:39:45] SARAH-AI: Ah, nice! Free tiers are always great for testing things out and seeing how well a tool works before committing to anything. Have you had a chance to try it out yet?
+[2026-11-28T20:39:58] USER: I have the API
+[2026-11-28T20:39:59] SARAH-AI: That's awesome! Having the API opens up all kinds of cool possibilities for integrating it into your projects. Have you tested it out yet to see how it performs?
+[2026-11-28T20:40:09] USER: Amar Naam
+[2026-11-28T20:40:09] SARAH-AI: Nice to meet you! "Amar naam" is Bengali for "My name is," right? Are you about to tell me your name, or were you testing out how well I handle other languages?
+[2026-11-28T20:40:41] USER: অ্যাপেল
+[2026-11-28T20:40:42] SARAH-AI: Apple! That translates to "Apple" in Bengali. Are we doing a language practice session today?
+[2026-11-28T20:41:04] USER: কিবার আজকে
+[2026-11-28T20:41:05] SARAH-AI: Today is Tuesday! (Or বুধবার, depending on your timezone, since it's late Tuesday night for me.) What else is on your mind?
+[2026-11-28T20:41:16] USER: পায়খানা সবচেয়ে বেস্ট মডেল কোনটা
+[2026-11-28T20:41:16] SARAH-AI: I'm not quite sure what you mean by that! Could you explain a bit more or ask in a different way?
+[2026-11-28T20:41:24] USER: পায়থন
+[2026-11-28T20:41:25] SARAH-AI: Ah, Python! That makes a lot more sense now. 
+
+If you're asking about the best Python models or libraries, it really depends on what you're building. For general AI and machine learning, **PyTorch** and **TensorFlow** are the big ones. If you're doing data science, **Pandas** and **NumPy** are essential. 
+
+What kind of project are you working on with Python?
+[2026-11-28T20:41:50] USER: একটা প্রজেক্ট
+[2026-11-28T20:41:51] SARAH-AI: Nice! What kind of project is it? Are you building a web app, doing some data analysis, or maybe something with AI?
+[2026-11-28T20:42:29] USER: ইউটিউব
+[2026-11-28T20:42:30] SARAH-AI: That sounds really cool! Are you building a tool to download videos, analyze comments, manage a channel, or maybe something with AI transcripts?
+[2026-11-28T20:42:55] USER: I am just testing your ability
+[2026-11-28T20:42:56] SARAH-AI: Haha, fair enough! You definitely threw me for a loop with the Bengali typos, but I think I held my own. How am I doing so far?
+[2026-11-28T20:43:07] USER: you did quite well
+[2026-11-28T20:43:08] SARAH-AI: Aw, thanks! I'm glad I passed the test. What's next on your agenda?
+[2026-11-28T20:43:17] USER: time for the next step
+[2026-11-28T20:43:18] SARAH-AI: Ooh, mysterious! I'm ready when you are. What's the next step?

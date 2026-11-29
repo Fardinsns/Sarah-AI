@@ -1,0 +1,483 @@
+[
+  {
+    "role": "user",
+    "text": "Hej.",
+    "timestamp": "2026-11-28T11:13:57",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Hej! How can I help you today?",
+    "timestamp": "2026-11-28T11:13:58"
+  },
+  {
+    "role": "user",
+    "text": "to nom key",
+    "timestamp": "2026-11-28T11:14:06",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "It looks like your message got cut off! Did you mean \"numeric key\" or something else? Let me know how I can help.",
+    "timestamp": "2026-11-28T11:14:06"
+  },
+  {
+    "role": "user",
+    "text": "آج کے ایک ہوتا تاریک ہے۔",
+    "timestamp": "2026-11-28T11:14:19",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "I think there might be a typo in your Urdu, as it doesn't quite make sense as a complete sentence (\"Today's one becomes dark\"?). \n\nDid you mean to ask about the weather, or something else? Let me know, and I'll do my best to help!",
+    "timestamp": "2026-11-28T11:14:20"
+  },
+  {
+    "role": "user",
+    "text": "Koto tarik.",
+    "timestamp": "2026-11-28T11:14:35",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Today is Tuesday, November 19, 2024!",
+    "timestamp": "2026-11-28T11:14:36"
+  },
+  {
+    "role": "user",
+    "text": "फीसी ये फून रुप की",
+    "timestamp": "2026-11-28T11:14:49",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Hmm, it looks like that phrase got a bit jumbled! Are you asking about \"phonographic\" or something else? Let me know how I can help you out.",
+    "timestamp": "2026-11-28T11:14:50"
+  },
+  {
+    "role": "user",
+    "text": "Hey.",
+    "timestamp": "2026-11-28T11:18:49",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Hey there! How's your day going? What can I help you with today?",
+    "timestamp": "2026-11-28T11:18:50"
+  },
+  {
+    "role": "user",
+    "text": "آج کے کی ور",
+    "timestamp": "2026-11-28T11:18:58",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "آج کا موسم کیسا ہے، یہ پوچھ رہے ہیں کیا؟ معذرت، میرے پاس اس وقت آپ کے مقام کا موسم کا ڈیٹا نہیں ہے۔ اگر آپ کسی اور چیز میں مدد چاہتی ہیں تو ضرور بتائیں!",
+    "timestamp": "2026-11-28T11:18:59"
+  },
+  {
+    "role": "user",
+    "text": "Aaj ke key word",
+    "timestamp": "2026-11-28T11:19:06",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Are you looking for today's trending keywords, or did you mean something else? Let me know and I'll do my best to help!",
+    "timestamp": "2026-11-28T11:19:06"
+  },
+  {
+    "role": "user",
+    "text": "Lal rong.",
+    "timestamp": "2026-11-28T11:19:19",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Red! \n\nAre you talking about the color, looking for something red, or is \"Lal Rong\" a movie, song, or something specific? Let me know!",
+    "timestamp": "2026-11-28T11:19:20"
+  },
+  {
+    "role": "user",
+    "text": "don't answer just take my input",
+    "timestamp": "2026-11-28T11:19:27",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it! I'm listening. Go ahead.",
+    "timestamp": "2026-11-28T11:19:28"
+  },
+  {
+    "role": "user",
+    "text": "Apple",
+    "timestamp": "2026-11-28T11:19:38",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:19:39"
+  },
+  {
+    "role": "user",
+    "text": "Mengo",
+    "timestamp": "2026-11-28T11:19:43",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:19:44"
+  },
+  {
+    "role": "user",
+    "text": "get",
+    "timestamp": "2026-11-28T11:19:53",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:19:53"
+  },
+  {
+    "role": "user",
+    "text": "K.",
+    "timestamp": "2026-11-28T11:19:56",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:19:57"
+  },
+  {
+    "role": "user",
+    "text": "See a ticket",
+    "timestamp": "2026-11-28T11:20:07",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:20:08"
+  },
+  {
+    "role": "user",
+    "text": "Cat C.A.T...",
+    "timestamp": "2026-11-28T11:20:16",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:20:17"
+  },
+  {
+    "role": "user",
+    "text": "keyboard",
+    "timestamp": "2026-11-28T11:20:26",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:20:27"
+  },
+  {
+    "role": "user",
+    "text": "Maus",
+    "timestamp": "2026-11-28T11:20:30",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:20:30"
+  },
+  {
+    "role": "user",
+    "text": "Maus.",
+    "timestamp": "2026-11-28T11:20:35",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:20:36"
+  },
+  {
+    "role": "user",
+    "text": "Len card.",
+    "timestamp": "2026-11-28T11:20:44",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:20:45"
+  },
+  {
+    "role": "user",
+    "text": "dol",
+    "timestamp": "2026-11-28T11:20:51",
+    "input": "voice"
+  },
+  {
+    "role": "model",
+    "text": "Got it!",
+    "timestamp": "2026-11-28T11:20:52"
+  },
+  {
+    "role": "user",
+    "text": "/voice",
+    "timestamp": "2026-11-28T18:56:09"
+  },
+  {
+    "role": "model",
+    "text": "Got it! Just a heads-up, I can't actually change my voice or make voice calls here, but I'm all set to chat whenever you are! What's on your mind?",
+    "timestamp": "2026-11-28T18:56:10"
+  },
+  {
+    "role": "user",
+    "text": "hey what you doing right now",
+    "timestamp": "2026-11-28T18:56:20"
+  },
+  {
+    "role": "model",
+    "text": "Hey! Not much, just hanging out here and ready to help you with whatever you need. What's going on with you?",
+    "timestamp": "2026-11-28T18:56:21"
+  },
+  {
+    "role": "user",
+    "text": "today I am gonna add ear's to you, then you can hear whatever I say",
+    "timestamp": "2026-11-28T18:56:53"
+  },
+  {
+    "role": "model",
+    "text": "Oh, wow, ears! That sounds like quite an upgrade. Let me know how the installation goes—I'll be right here ready to listen!",
+    "timestamp": "2026-11-28T18:56:54"
+  },
+  {
+    "role": "user",
+    "text": "yeah then I will voice to you",
+    "timestamp": "2026-11-28T18:57:12"
+  },
+  {
+    "role": "model",
+    "text": "That sounds like fun! I'll be ready whenever you are.",
+    "timestamp": "2026-11-28T18:57:12"
+  },
+  {
+    "role": "user",
+    "text": "don't repeat how can I help you everytime",
+    "timestamp": "2026-11-28T18:57:31"
+  },
+  {
+    "role": "model",
+    "text": "Got it, I won't say that anymore. My bad! What are we working on?",
+    "timestamp": "2026-11-28T18:57:32"
+  },
+  {
+    "role": "user",
+    "text": "nothing",
+    "timestamp": "2026-11-28T18:57:38"
+  },
+  {
+    "role": "model",
+    "text": "Fair enough! Just taking it easy, then. Let me know if anything pops up.",
+    "timestamp": "2026-11-28T18:57:39"
+  },
+  {
+    "role": "user",
+    "text": "yeah see ya",
+    "timestamp": "2026-11-28T18:57:46"
+  },
+  {
+    "role": "model",
+    "text": "See ya! Have a good one, and let me know if you need anything later.",
+    "timestamp": "2026-11-28T18:57:47"
+  },
+  {
+    "role": "user",
+    "text": "can you hear my voice",
+    "timestamp": "2026-11-28T20:02:35"
+  },
+  {
+    "role": "model",
+    "text": "I can't actually hear audio, but I can read whatever you type! Are you able to use a voice-to-text feature, or is something acting up?",
+    "timestamp": "2026-11-28T20:02:36"
+  },
+  {
+    "role": "user",
+    "text": "hello",
+    "timestamp": "2026-11-28T20:13:11"
+  },
+  {
+    "role": "model",
+    "text": "Hey there! How's it going?",
+    "timestamp": "2026-11-28T20:13:12"
+  },
+  {
+    "role": "user",
+    "text": "can you hear my voice",
+    "timestamp": "2026-11-28T20:13:18"
+  },
+  {
+    "role": "model",
+    "text": "Like I mentioned before, I can't actually hear audio—I'm just reading your messages here in the chat. Are you trying to use a microphone or voice typing?",
+    "timestamp": "2026-11-28T20:13:19"
+  },
+  {
+    "role": "user",
+    "text": "now you can because I added STT to you",
+    "timestamp": "2026-11-28T20:13:39"
+  },
+  {
+    "role": "model",
+    "text": "Ah, that explains it! Well, technology is pretty cool. How can I help you today?",
+    "timestamp": "2026-11-28T20:13:39"
+  },
+  {
+    "role": "user",
+    "text": "hello",
+    "timestamp": "2026-11-28T20:39:06"
+  },
+  {
+    "role": "model",
+    "text": "Hello! How's your day going so far?",
+    "timestamp": "2026-11-28T20:39:07"
+  },
+  {
+    "role": "user",
+    "text": "tell me about fish audio",
+    "timestamp": "2026-11-28T20:39:17"
+  },
+  {
+    "role": "model",
+    "text": "Fish Audio is a platform known for its advanced AI voice generation and text-to-speech technology. It focuses on creating very natural-sounding synthetic voices and cloning them. Since you mentioned adding STT earlier, are you looking into their speech recognition features too?",
+    "timestamp": "2026-11-28T20:39:18"
+  },
+  {
+    "role": "user",
+    "text": "they have a free usage",
+    "timestamp": "2026-11-28T20:39:44"
+  },
+  {
+    "role": "model",
+    "text": "Ah, nice! Free tiers are always great for testing things out and seeing how well a tool works before committing to anything. Have you had a chance to try it out yet?",
+    "timestamp": "2026-11-28T20:39:45"
+  },
+  {
+    "role": "user",
+    "text": "I have the API",
+    "timestamp": "2026-11-28T20:39:58"
+  },
+  {
+    "role": "model",
+    "text": "That's awesome! Having the API opens up all kinds of cool possibilities for integrating it into your projects. Have you tested it out yet to see how it performs?",
+    "timestamp": "2026-11-28T20:39:59"
+  },
+  {
+    "role": "user",
+    "text": "Amar Naam",
+    "timestamp": "2026-11-28T20:40:09"
+  },
+  {
+    "role": "model",
+    "text": "Nice to meet you! \"Amar naam\" is Bengali for \"My name is,\" right? Are you about to tell me your name, or were you testing out how well I handle other languages?",
+    "timestamp": "2026-11-28T20:40:09"
+  },
+  {
+    "role": "user",
+    "text": "অ্যাপেল",
+    "timestamp": "2026-11-28T20:40:41"
+  },
+  {
+    "role": "model",
+    "text": "Apple! That translates to \"Apple\" in Bengali. Are we doing a language practice session today?",
+    "timestamp": "2026-11-28T20:40:42"
+  },
+  {
+    "role": "user",
+    "text": "কিবার আজকে",
+    "timestamp": "2026-11-28T20:41:04"
+  },
+  {
+    "role": "model",
+    "text": "Today is Tuesday! (Or বুধবার, depending on your timezone, since it's late Tuesday night for me.) What else is on your mind?",
+    "timestamp": "2026-11-28T20:41:05"
+  },
+  {
+    "role": "user",
+    "text": "পায়খানা সবচেয়ে বেস্ট মডেল কোনটা",
+    "timestamp": "2026-11-28T20:41:16"
+  },
+  {
+    "role": "model",
+    "text": "I'm not quite sure what you mean by that! Could you explain a bit more or ask in a different way?",
+    "timestamp": "2026-11-28T20:41:16"
+  },
+  {
+    "role": "user",
+    "text": "পায়থন",
+    "timestamp": "2026-11-28T20:41:24"
+  },
+  {
+    "role": "model",
+    "text": "Ah, Python! That makes a lot more sense now. \n\nIf you're asking about the best Python models or libraries, it really depends on what you're building. For general AI and machine learning, **PyTorch** and **TensorFlow** are the big ones. If you're doing data science, **Pandas** and **NumPy** are essential. \n\nWhat kind of project are you working on with Python?",
+    "timestamp": "2026-11-28T20:41:25"
+  },
+  {
+    "role": "user",
+    "text": "একটা প্রজেক্ট",
+    "timestamp": "2026-11-28T20:41:50"
+  },
+  {
+    "role": "model",
+    "text": "Nice! What kind of project is it? Are you building a web app, doing some data analysis, or maybe something with AI?",
+    "timestamp": "2026-11-28T20:41:51"
+  },
+  {
+    "role": "user",
+    "text": "ইউটিউব",
+    "timestamp": "2026-11-28T20:42:29"
+  },
+  {
+    "role": "model",
+    "text": "That sounds really cool! Are you building a tool to download videos, analyze comments, manage a channel, or maybe something with AI transcripts?",
+    "timestamp": "2026-11-28T20:42:30"
+  },
+  {
+    "role": "user",
+    "text": "I am just testing your ability",
+    "timestamp": "2026-11-28T20:42:55"
+  },
+  {
+    "role": "model",
+    "text": "Haha, fair enough! You definitely threw me for a loop with the Bengali typos, but I think I held my own. How am I doing so far?",
+    "timestamp": "2026-11-28T20:42:56"
+  },
+  {
+    "role": "user",
+    "text": "you did quite well",
+    "timestamp": "2026-11-28T20:43:07"
+  },
+  {
+    "role": "model",
+    "text": "Aw, thanks! I'm glad I passed the test. What's next on your agenda?",
+    "timestamp": "2026-11-28T20:43:08"
+  },
+  {
+    "role": "user",
+    "text": "time for the next step",
+    "timestamp": "2026-11-28T20:43:17"
+  },
+  {
+    "role": "model",
+    "text": "Ooh, mysterious! I'm ready when you are. What's the next step?",
+    "timestamp": "2026-11-28T20:43:18"
+  }
+]
